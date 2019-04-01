@@ -55,7 +55,7 @@ class _MyAppState extends State<MyApp> with SingleTickerProviderStateMixin {
 
 ```
 
-### Setup replacing Image.
+### Setup text
 
 ```dart
   void loadAnimation() async {
